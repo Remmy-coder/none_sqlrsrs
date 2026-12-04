@@ -1,0 +1,9 @@
+[package]
+name = "sqlrs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bincode = { version = "2.0.0", features = ["serde"] }
+nom = "8.0.0"
+serde = { version = "1.0.229", features = ["derive"] }
