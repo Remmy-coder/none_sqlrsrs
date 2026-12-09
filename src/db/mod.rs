@@ -1,4 +1,6 @@
 mod executor;
+pub mod parser;
 mod query;
-mod schema;
-mod storage_engine;
+pub mod schema;
+pub mod storage_engine;
+mod storage_error;

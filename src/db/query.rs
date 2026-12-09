@@ -1,5 +1,5 @@
 #[derive(Debug, PartialEq, Eq, Clone, Hash)]
-pub struct Identifier(String);
+pub struct Identifier(pub String);
 
 impl From<String> for Identifier {
     fn from(value: String) -> Self {
@@ -9,8 +9,8 @@ impl From<String> for Identifier {
 
 #[derive(Debug)]
 pub struct QueryPlan {
-    projection: Vec<Identifier>,
-    table: Identifier,
+    pub projection: Vec<Identifier>,
+    pub table: Identifier,
 }
 
 pub struct QueryPlanner {}
